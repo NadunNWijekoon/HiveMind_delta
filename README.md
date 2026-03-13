@@ -1,2 +1,2 @@
 # HiveMind_delta
-HiveMind [GAMMA] .ver_{ALPHA**modified*}
+HiveMind [GAMMA] .ver_{ALPHA:*modified*}
